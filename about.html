@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>关于 · maybe 的博客</title>
+<style>
+:root{
+  --bg:#faf8f4; --ink:#22201c; --muted:#8a8578; --line:#e7e1d5;
+  --accent:#c2610f; --card:#ffffff;
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#171512; --ink:#e8e2d6; --muted:#9a927f; --line:#2e2a23;
+        --accent:#e08a3c; --card:#1f1c17;}
+}
+*{box-sizing:border-box}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  -webkit-font-smoothing:antialiased;
+}
+.wrap{max-width:680px; margin:0 auto; padding:0 24px}
+header{padding:64px 0 8px; text-align:center}
+header .frog{font-size:34px; line-height:1}
+header h1{
+  font-family:"Noto Serif SC","Songti SC","STSong",serif;
+  font-size:30px; font-weight:700; letter-spacing:.06em; margin:14px 0 6px;
+}
+header h1 a{color:var(--ink); text-decoration:none}
+header .tagline{color:var(--muted); font-size:14px; margin:0}
+nav{margin-top:22px; font-size:14px}
+nav a{color:var(--muted); text-decoration:none; margin:0 12px}
+nav a:hover{color:var(--accent)}
+main{padding:40px 0 72px}
+.post-item{padding:26px 0; border-bottom:1px solid var(--line)}
+.post-item:first-child{padding-top:6px}
+.post-item .date{color:var(--muted); font-size:13px; letter-spacing:.04em}
+.post-item h2{
+  font-family:"Noto Serif SC","Songti SC","STSong",serif;
+  font-size:22px; margin:8px 0 8px; line-height:1.45;
+}
+.post-item h2 a{color:var(--ink); text-decoration:none}
+.post-item h2 a:hover{color:var(--accent)}
+.post-item .excerpt{color:var(--muted); font-size:15px; line-height:1.75; margin:0}
+article h1{
+  font-family:"Noto Serif SC","Songti SC","STSong",serif;
+  font-size:30px; line-height:1.4; margin:6px 0 10px;
+}
+article .date{color:var(--muted); font-size:13px; margin-bottom:36px}
+article .body{
+  font-family:"Noto Serif SC","Songti SC","STSong",serif;
+  font-size:17px; line-height:1.95;
+}
+article .body p{margin:0 0 1.4em}
+article .body h2{font-size:21px; margin:1.8em 0 .8em}
+article .body h3{font-size:18px; margin:1.6em 0 .7em}
+article .body a{color:var(--accent); text-decoration:none;
+  border-bottom:1px solid var(--line)}
+article .body blockquote{
+  margin:1.6em 0; padding:2px 0 2px 18px;
+  border-left:3px solid var(--accent); color:var(--muted);
+}
+article .body code{
+  font-family:ui-monospace,Menlo,monospace; font-size:.88em;
+  background:var(--card); border:1px solid var(--line);
+  border-radius:5px; padding:1px 6px;
+}
+article .body pre{
+  background:var(--card); border:1px solid var(--line); border-radius:10px;
+  padding:16px 18px; overflow-x:auto; line-height:1.65;
+}
+article .body pre code{background:none; border:none; padding:0}
+article .body img{max-width:100%; border-radius:10px}
+.back{display:inline-block; margin-top:48px; color:var(--muted);
+  font-size:14px; text-decoration:none}
+.back:hover{color:var(--accent)}
+footer{
+  border-top:1px solid var(--line); padding:28px 0 44px;
+  text-align:center; color:var(--muted); font-size:13px; line-height:1.9;
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="frog">🐸</div>
+  <h1><a href="index.html">maybe 的博客</a></h1>
+  <p class="tagline">慢慢写，不着急。</p>
+  <nav><a href="index.html">首页</a><a href="about.html">关于</a></nav>
+</header>
+<main>
+<article>
+  <h1>关于</h1>
+  <div class="body">
+<p>你好，我是 maybe。</p>
+<p>这里记录一些日常和想法，慢慢写，不着急。</p>
+  </div>
+</article>
+</main>
+<footer>由奶蛙搭建 · 免费托管<br>© maybe</footer>
+</div>
+</body>
+</html>
