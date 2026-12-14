@@ -29,11 +29,6 @@ body{
     var(--bg);
 }
 ::selection{background:var(--accent); color:#fff}
-#progress{
-  position:fixed; top:0; left:0; height:3px; width:0; z-index:10;
-  background:linear-gradient(90deg, var(--accent), #e8a34c);
-  transition:width .1s linear;
-}
 .wrap{max-width:700px; margin:0 auto; padding:0 24px}
 @keyframes rise{from{opacity:0; transform:translateY(10px)} to{opacity:1; transform:none}}
 header{padding:72px 0 6px; text-align:center; animation:rise .6s ease both}
@@ -177,7 +172,6 @@ footer .frog{font-size:18px}
 </style>
 </head>
 <body>
-<div id="progress"></div>
 <div class="wrap">
 <header>
   <img class="avatar" src="avatar.jpg" alt="maybe 的头像">
@@ -196,13 +190,5 @@ footer .frog{font-size:18px}
 </main>
 <footer>慢慢写，不着急<br>© maybe</footer>
 </div>
-<script>
-addEventListener('scroll',function(){
-  var h=document.documentElement;
-  var max=h.scrollHeight-h.clientHeight;
-  document.getElementById('progress').style.width=
-    (max>0? (h.scrollTop/max*100):0)+'%';
-},{passive:true});
-</script>
 </body>
 </html>
