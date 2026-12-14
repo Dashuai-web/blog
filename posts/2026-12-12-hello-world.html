@@ -88,8 +88,9 @@ article h1{
 }
 article .meta{
   color:var(--muted); font-size:13px; letter-spacing:.06em;
-  margin-bottom:34px;
+  padding-bottom:26px; margin-bottom:34px; border-bottom:1px solid var(--line);
 }
+article .meta .dot{color:var(--accent); margin:0 8px}
 article .body{
   font-family:var(--serif); font-size:17.5px; line-height:2;
   letter-spacing:.015em; text-align:justify;
@@ -178,7 +179,7 @@ footer .frog{font-size:18px}
 <main>
 <article>
   <h1>你好，世界</h1>
-  <div class="meta">2026-12-12</div>
+  <div class="meta">2026-12-12<span class="dot">·</span>约 1 分钟</div>
   <div class="body">
 <p>这是我的第一篇文章。</p>
 <p>博客已经搭好了，托管是免费的，不用服务器，也不用操心维护。以后想写什么，就写在这里，慢慢更新。</p>
