@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="慢慢写，不着急。">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🐸</text></svg>">
+<link rel="icon" href="avatar.jpg">
 <title>首页 · maybe 的博客</title>
 <style>
 :root{
@@ -37,12 +37,12 @@ body{
 .wrap{max-width:700px; margin:0 auto; padding:0 24px}
 @keyframes rise{from{opacity:0; transform:translateY(10px)} to{opacity:1; transform:none}}
 header{padding:72px 0 6px; text-align:center; animation:rise .6s ease both}
-header .frog{
-  display:inline-flex; align-items:center; justify-content:center;
-  width:68px; height:68px; font-size:36px; line-height:1;
-  background:var(--card); border:1px solid var(--line); border-radius:50%;
-  box-shadow:var(--shadow);
+header .avatar{
+  width:84px; height:84px; border-radius:50%; object-fit:cover;
+  border:3px solid var(--card); box-shadow:var(--shadow);
+  transition:transform .3s ease;
 }
+header .avatar:hover{transform:rotate(-4deg) scale(1.05)}
 header h1{
   font-family:var(--serif); font-size:32px; font-weight:700;
   letter-spacing:.08em; margin:20px 0 8px;
@@ -180,7 +180,7 @@ footer .frog{font-size:18px}
 <div id="progress"></div>
 <div class="wrap">
 <header>
-  <div class="frog">🐸</div>
+  <img class="avatar" src="avatar.jpg" alt="maybe 的头像">
   <h1><a href="index.html">maybe 的博客</a></h1>
   <p class="tagline">慢慢写，不着急。</p>
   <nav><a href="index.html">首页</a><a href="about.html">关于</a></nav>
